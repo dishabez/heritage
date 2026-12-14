@@ -1,0 +1,207 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "$2b$10$EPYc1q5D5g7P9wZ8K5v9OeXq3rT8wZ1yQ2m3n4o5p6q7r8s9t0u1v",
+      "nickname": "管理员",
+      "role": 1,
+      "created_at": "2024-05-20T00:00:00.000Z"
+    }
+  ],
+  "heritages": [
+    {
+      "id": 1,
+      "title": "苏绣",
+      "category": "传统美术",
+      "region": "江苏苏州",
+      "summary": "苏绣，是苏州地区刺绣产品的总称，以针法活泼、色彩清雅、图案秀丽、构思巧妙著称。具有平、齐、和、光、顺、匀的艺术风格，素有‘东方明珠’之称。",
+      "cover": "/uploads/1796801802173.jpg",
+      "status": 1,
+      "created_at": "2024-05-20T00:00:00.000Z",
+      "images": [],
+      "timeline": [
+        {
+          "year": "宋代",
+          "event": "苏州刺绣已具相当规模，并在民间广泛流传。"
+        },
+        {
+          "year": "明代",
+          "event": "苏绣结合了文人画的意境，形成了精细雅洁的独特风格。"
+        },
+        {
+          "year": "清代",
+          "event": "苏绣进入鼎盛期，出现了‘双面绣’等高超技艺。"
+        },
+        {
+          "year": "当代",
+          "event": "列入第一批国家级非物质文化遗产名录。"
+        }
+      ],
+      "masters": "国家级非遗传承人：姚建萍、顾文霞",
+      "origin": "江苏苏州吴县一带",
+      "narration": null
+    },
+    {
+      "id": 2,
+      "title": "粤绣",
+      "category": "传统美术",
+      "region": "广东广州",
+      "summary": "粤绣包括广绣和潮绣，以布局满、图案繁茂、场面热烈、用色富丽、对比强烈而著称。善于利用禽鸟、花卉等自然物象，具有浓郁的南国风情。",
+      "cover": "/uploads/1796803077545.jpg",
+      "status": 1,
+      "created_at": "2024-05-20T00:00:00.000Z",
+      "images": [],
+      "timeline": [
+        {
+          "year": "唐代",
+          "event": "广东刺绣已有较高水平，并作为贡品进献朝廷。"
+        },
+        {
+          "year": "明代",
+          "event": "广绣吸收了西方绘画的透视与色彩原理，风格独具。"
+        },
+        {
+          "year": "清代",
+          "event": "粤绣达到鼎盛，大量出口海外，享誉世界。"
+        },
+        {
+          "year": "当代",
+          "event": "列入国家级非物质文化遗产名录。"
+        }
+      ],
+      "masters": "国家级非遗传承人：陈少芳、康惠芳",
+      "origin": "广东广州、潮州",
+      "narration": null
+    },
+    {
+      "id": 3,
+      "title": "湘绣",
+      "category": "传统美术",
+      "region": "湖南长沙",
+      "summary": "湘绣是以湖南长沙为中心的刺绣产品的总称。以着色富于层次、绣品若画为特点，形象生动逼真，色彩鲜明，富有立体感。以‘鬅毛针’绣狮虎最为著名。",
+      "cover": "/uploads/1796803644278.jpg",
+      "status": 1,
+      "created_at": "2024-05-20T00:00:00.000Z",
+      "images": [],
+      "timeline": [
+        {
+          "year": "春秋战国",
+          "event": "长沙楚墓出土的刺绣品证明湖南刺绣历史悠久。"
+        },
+        {
+          "year": "清代",
+          "event": "湘绣逐渐自成体系，并走向繁荣。"
+        },
+        {
+          "year": "近代",
+          "event": "发明鬅毛针法，绣制的狮虎栩栩如生。"
+        },
+        {
+          "year": "当代",
+          "event": "列入国家级非物质文化遗产名录。"
+        }
+      ],
+      "masters": "国家级非遗传承人：江再红、柳建新",
+      "origin": "湖南长沙",
+      "narration": null
+    },
+    {
+      "id": 4,
+      "title": "蜀绣",
+      "category": "传统美术",
+      "region": "四川成都",
+      "summary": "蜀绣又名‘川绣’，是以四川成都为中心的刺绣品总称。以软缎和彩丝为主要原料，针法严谨，针脚平齐，构图疏朗，具有浓厚的地方色彩。",
+      "cover": "/uploads/1796803653180.jpg",
+      "status": 1,
+      "created_at": "2024-05-20T00:00:00.000Z",
+      "images": [],
+      "timeline": [
+        {
+          "year": "汉代",
+          "event": "蜀绣已相当发达，朝廷设有专管蜀锦蜀绣的官员。"
+        },
+        {
+          "year": "晋代",
+          "event": "蜀绣与蜀锦并称‘蜀中之宝’。"
+        },
+        {
+          "year": "宋代",
+          "event": "蜀绣在针法上更加丰富，达到极高的艺术水平。"
+        },
+        {
+          "year": "当代",
+          "event": "列入第一批国家级非物质文化遗产名录。"
+        }
+      ],
+      "masters": "国家级非遗传承人：郝淑萍、孟德芝",
+      "origin": "四川成都",
+      "narration": null
+    },
+    {
+      "id": 6,
+      "title": "书法",
+      "category": "",
+      "region": "",
+      "summary": "",
+      "cover": "/uploads/1797232117899.jpg",
+      "status": 1,
+      "created_at": "2026-12-14T07:08:38.383Z",
+      "images": [],
+      "timeline": [],
+      "narration": null
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "heritage_id": 1,
+      "user_id": 1,
+      "nickname": "游客小明",
+      "content": "苏绣真的太美了，双面绣简直巧夺天工！",
+      "status": 1,
+      "created_at": "2024-05-21T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "heritage_id": 3,
+      "user_id": 1,
+      "nickname": "非遗小迷妹",
+      "content": "湘绣的鬅毛针法太神奇了，绣出的老虎像真的一样，请问哪里可以学？",
+      "status": 1,
+      "created_at": "2024-05-22T09:15:00.000Z"
+    },
+    {
+      "id": 3,
+      "heritage_id": 2,
+      "user_id": 1,
+      "nickname": "广州老街坊",
+      "content": "广绣的色彩真的很鲜艳，中西合璧的感觉很有特色！",
+      "status": 1,
+      "created_at": "2024-05-23T14:30:00.000Z"
+    },
+    {
+      "id": 4,
+      "heritage_id": 4,
+      "user_id": 1,
+      "nickname": "成都吃客",
+      "content": "蜀绣的熊猫太乖了！希望能多出点文创周边。",
+      "status": 2,
+      "created_at": "2024-05-23T16:20:00.000Z"
+    },
+    {
+      "id": 5,
+      "heritage_id": 1,
+      "user_id": 1,
+      "nickname": "键盘侠",
+      "content": "这是什么垃圾广告，加群领红包...",
+      "status": 2,
+      "created_at": "2024-05-24T08:00:00.000Z"
+    }
+  ],
+  "_nextId": {
+    "user": 2,
+    "heritage": 7,
+    "comment": 6
+  }
+}

@@ -1,0 +1,19 @@
+### 1. 测试登录 (用默认管理员账号)
+POST http://localhost:3000/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "123456"
+}
+
+### 2. 测试获取非遗列表 (不需要登录就能看)
+GET http://localhost:3000/api/heritage?page=1&size=10
+### 3. 注册一个新的管理员
+POST http://localhost:3000/api/auth/register
+Content-Type: application/json
+
+{
+  "username": "admin2",
+  "password": "123456"
+}

@@ -1,25 +1,25 @@
 {
-  "name": "final-admin",
-  "private": true,
-  "version": "0.0.0",
-  "type": "module",
+  "name": "final-server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "start": "node app.js",
+    "dev": "nodemon app.js"
   },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
   "dependencies": {
-    "axios": "^1.22.0",
-    "element-plus": "^2.14.9",
-    "pinia": "^4.1.0",
-    "vue": "^3.5.46",
-    "vue-router": "^5.6.1"
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.2.0",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1"
   },
   "devDependencies": {
-    "@vitejs/devtools": "^0.8.3",
-    "@vitejs/devtools-rolldown": "^0.8.3",
-    "@vitejs/devtools-vite": "^0.8.3",
-    "@vitejs/plugin-vue": "^6.0.11",
-    "vite": "^8.4.0"
+    "nodemon": "^3.1.14"
   }
 }
